@@ -1,7 +1,6 @@
 ##Migrations
 `php artisan make:migration create_persons_table --create=persons`      
-`php artisan make:migration create_pilots_table --create=pilots`  
-`php artisan make:migration create_clients_table --create=clients`  
+`php artisan make:migration create_pilots_table --create=pilots`   
 `php artisan make:migration create_sites_table --create=sites`  
 `php artisan make:migration create_reservations_table --create=reservations`  
 `php artisan make:migration create_visits_table --create=visits`  
@@ -14,6 +13,7 @@
 `php artisan make:migration create_reservation_status_table --create=reservation_states`  
 `php artisan make:migration create_images_table --create=images`  
 `php artisan make:migration create_equipment_revisions_table --create=equipment_revisions`  
+`php artisan make:migration create_backup_revisions_table --create=backup_revisions`  
  
 
   
