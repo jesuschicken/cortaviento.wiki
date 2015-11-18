@@ -13,5 +13,7 @@
 `php artisan make:migration create_genders_table --create=genders`  
 `php artisan make:migration create_reservation_states_table --create=reservation_states`  
 `php artisan make:migration create_images_table --create=images`  
+`php artisan make:migration create_equipment_revisions_table --create=equipment_revisions`  
+ 
 
   
