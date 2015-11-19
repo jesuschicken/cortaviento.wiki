@@ -21,7 +21,7 @@
 `php artisan make:migration create_backup_revisions_table --create=backup_revisions`  
 `php artisan make:migration add_foreign_keys`  
 
- ##Models
+ ##Models  
 `php artisan make:model Person`  
 `php artisan make:model Pilot`  
 `php artisan make:model Site`  
