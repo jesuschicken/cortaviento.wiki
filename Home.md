@@ -8,7 +8,7 @@
 `php artisan make:migration create_persons_table --create=persons`      
 `php artisan make:migration create_pilots_table --create=pilots`   
 `php artisan make:migration create_sites_table --create=sites`  
-`php artisan make:migration create_sites_pilots_table -create=sites_pilots`  
+`php artisan make:migration create_sites_pilots_table --create=sites_pilots`  
 `php artisan make:migration create_reservations_table --create=reservations`  
 `php artisan make:migration create_visits_table --create=visits`  
 `php artisan make:migration create_session_logs_table --create=session_logs`  
