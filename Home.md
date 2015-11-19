@@ -19,8 +19,8 @@
 `php artisan make:migration create_images_table --create=images`  
 `php artisan make:migration create_equipment_revisions_table --create=equipment_revisions`  
 `php artisan make:migration create_backup_revisions_table --create=backup_revisions`  
-`php artisan make:migration add_foreign_keys`    
- 
+`php artisan make:migration add_foreign_keys`  
+
  ##Models
 `php artisan make:model Person`  
 `php artisan make:model Pilot`  
