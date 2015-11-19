@@ -1,3 +1,9 @@
+##Config .env file
+`DB_HOST=localhost`  
+`DB_DATABASE=cortaviento_db`  
+`DB_USERNAME=root`  
+`DB_PASSWORD=ppackkck`  
+
 ##Migrations
 `php artisan make:migration create_persons_table --create=persons`      
 `php artisan make:migration create_pilots_table --create=pilots`   
