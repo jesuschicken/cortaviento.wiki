@@ -21,6 +21,18 @@
 `php artisan make:migration create_backup_revisions_table --create=backup_revisions`  
 `php artisan make:migration add_foreign_keys`    
  
- 
-
-  
+ ##Models
+`php artisan make:model Person`  
+`php artisan make:model Pilot`  
+`php artisan make:model Site`  
+`php artisan make:model Reservation`  
+`php artisan make:model Visit`  
+`php artisan make:model Session_Log`  
+`php artisan make:model City`  
+`php artisan make:model State`  
+`php artisan make:model Country`  
+`php artisan make:model Gender`  
+`php artisan make:model Reservation_State`  
+`php artisan make:model Image`  
+`php artisan make:model Equipment_Revision`  
+`php artisan make:model Backup_Revision`   
