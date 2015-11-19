@@ -25,8 +25,7 @@
 ##Models  
 `php artisan make:model Person`  
 `php artisan make:model Pilot`  
-`php artisan make:model Site`  
-`php artisan make:model Pilot_Site`  
+`php artisan make:model Site`    
 `php artisan make:model Reservation`  
 `php artisan make:model Visit`  
 `php artisan make:model Session_Log`  
