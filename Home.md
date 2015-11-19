@@ -22,6 +22,7 @@
 `php artisan make:migration add_foreign_keys`  
 
  ##Models  
+  
 `php artisan make:model Person`  
 `php artisan make:model Pilot`  
 `php artisan make:model Site`  
