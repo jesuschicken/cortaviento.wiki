@@ -5,7 +5,6 @@
 `php artisan make:migration create_reservations_table --create=reservations`  
 `php artisan make:migration create_visits_table --create=visits`  
 `php artisan make:migration create_session_logs_table --create=session_logs`  
-`php artisan make:migration create_site_owners_table --create=site_owners`  
 `php artisan make:migration create_cities_table --create=cities`  
 `php artisan make:migration create_states_table --create=states`  
 `php artisan make:migration create_countries_table --create=countries`  
