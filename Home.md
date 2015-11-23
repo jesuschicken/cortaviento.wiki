@@ -11,6 +11,7 @@
 `php artisan make:migration create_pilots_sites_table --create=sites_pilots`  
 `php artisan make:migration create_agendas_table --create=agendas`  
 `php artisan make:migration create_reservations_table --create=reservations`  
+`php artisan make:migration create_reservations_states_table --create=reservations_states`  
 `php artisan make:migration create_agendas_reservations_table --create=agendas_reservations`  
 `php artisan make:migration create_visits_table --create=visits`  
 `php artisan make:migration create_session_logs_table --create=session_logs`  
