@@ -27,8 +27,10 @@
 `php artisan make:migration add_foreign_keys`  
 
 ##Models  
+`php artisan make:model User_Type`  
 `php artisan make:model Person`  
 `php artisan make:model Pilot`  
+`php artisan make:model Pilot_Type`  
 `php artisan make:model Site`    
 `php artisan make:model Agenda`  
 `php artisan make:model Agendas_States`  
