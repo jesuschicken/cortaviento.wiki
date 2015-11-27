@@ -5,11 +5,11 @@
 `DB_PASSWORD=ppackkck`  
 
 ##Migrations
-`php artisan make:migration create_users_types_table --create=users_types`   
+`php artisan make:migration create_roles_table --create=users_types`   
 `php artisan make:migration create_persons_table --create=persons`  
 `php artisan make:migration create_pilots_table --create=pilots`  
-`php artisan make:migration create_pilots_types_table --create=pilots_types`  
-`php artisan make:migration create_pilots_pilots_types_table --create=pilots_pilots_types`  
+`php artisan make:migration create_types_table --create=pilots_types`  
+`php artisan make:migration create_pilots_types_table --create=pilots_pilots_types`  
 `php artisan make:migration create_sites_table --create=sites`  
 `php artisan make:migration create_pilots_sites_table --create=sites_pilots`  
 `php artisan make:migration create_agendas_table --create=agendas`  
@@ -27,10 +27,10 @@
 `php artisan make:migration add_foreign_keys`  
 
 ##Models  
-`php artisan make:model User_Type`  
+`php artisan make:model Role`  
 `php artisan make:model Person`  
 `php artisan make:model Pilot`  
-`php artisan make:model Pilot_Type`  
+`php artisan make:model Type`  
 `php artisan make:model Site`    
 `php artisan make:model Agenda`  
 `php artisan make:model Agendas_States`  
