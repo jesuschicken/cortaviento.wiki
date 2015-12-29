@@ -1,10 +1,17 @@
-##Install Scaffolding Lib
+## Instalar Laravel
+`sudo composer create-project laravel/laravel Paraventuras --prefer-dist`  
+
+##Instalar Scaffolding Lib
+###1. Instalar con composer  
+
 `sudo composer create-project laravel/laravel Paraventuras --prefer-dist`
 
-Open config/app.php and, to your providers array at the bottom, add:
+### 2.Abrir config/app.php y, agregar al array providers:  
+
 "Laralib\L5scaffold\GeneratorsServiceProvider::class"
 
-
+### 3.En archivo "/vendor/laralib/l5scaffold/src/Commands/ScaffoldMakeCommand.php" cambiar  
+`use Illuminate\Foundation\Composer` por `use Illuminate\Support\Composer`  
 
 ##Config .env file
 `DB_HOST=localhost`  
