@@ -1,6 +1,14 @@
+##Install Scaffolding Lib
+`sudo composer create-project laravel/laravel Paraventuras --prefer-dist`
+
+Open config/app.php and, to your providers array at the bottom, add:
+"Laralib\L5scaffold\GeneratorsServiceProvider::class"
+
+
+
 ##Config .env file
 `DB_HOST=localhost`  
-`DB_DATABASE=cortaviento_db`  
+`DB_DATABASE=paraventuras_db`  
 `DB_USERNAME=root`  
 `DB_PASSWORD=ppackkck`  
 
