@@ -25,6 +25,7 @@
 `php artisan make:migration create_types_table --create=pilots_types`  
 `php artisan make:migration create_pilots_types_table --create=pilots_pilots_types`  
 `php artisan make:migration create_sites_table --create=sites`  
+`php artisan make:migration create_tariffs_table --create=tariffs`  
 `php artisan make:migration create_sites_tariffs_table --create=sites_tariffs`   
 `php artisan make:migration create_pilots_sites_table --create=sites_pilots`  
 `php artisan make:migration create_agendas_table --create=agendas`  
